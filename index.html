@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<!-- ── OPEN GRAPH (WhatsApp, Facebook, Discord, Telegram) ── -->
+<meta property="og:title" content="WEBBANK — Sistema Bancario con Cripto" />
+<meta property="og:description" content="Sistema bancario. Gestiona tu dinero, transfiere y compra Bitcoin, Ethereum y Cardano con precios en tiempo real." />
+<meta property="og:image" content="https://raw.githubusercontent.com/Dark-D15/WEBANK/main/preview.png" />
+<meta property="og:url" content="https://TU-URL-AQUI.com" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="WEBBANK" />
+
+<!-- ── TWITTER / X ── -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="WEBBANK — Sistema Bancario con Cripto" />
+<meta name="twitter:description" content="Sistema bancario. Gestiona tu dinero, transfiere y compra Bitcoin, Ethereum y Cardano con precios en tiempo real." />
+<meta name="twitter:image" content="https://raw.githubusercontent.com/Dark-D15/WEBANK/main/preview.png" />
+
+<!-- ── GENERAL ── -->
+<meta name="description" content="Sistema bancario. Gestiona tu dinero, transfiere y compra Bitcoin, Ethereum y Cardano con precios en tiempo real." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WEBBANK</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/png" sizes="32x32" href="sourse/img/logo.png">
+<link rel="icon" type="image/png" sizes="16x16" href="sourse/img/logo.png">
+
+</head>
+<body>
+
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+<div class="orb orb-3"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">
+    <div class="logo-icon">
+      <img src="sourse/img/logo.png" alt="logo webbank">
+    </div>
+    WEB<span>BANK</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#features">Características</a></li>
+    <li><a href="#how">Cómo funciona</a></li>
+    <li><a href="#tech">Tecnología</a></li>
+    <li><a href="#download">Descargar</a></li>
+  </ul>
+  <a class="btn-dl" href="sourse/files/WEBBANK-Installer-v1.0.exe" target="_blank">⬇ Descargar</a>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#features" onclick="toggleMenu()">Características</a>
+  <a href="#how" onclick="toggleMenu()">Cómo funciona</a>
+  <a href="#tech" onclick="toggleMenu()">Tecnología</a>
+  <a href="#download" onclick="toggleMenu()">Descargar</a>
+  <a href="sourse/files/WEBBANK-Installer-v1.0.exe" target="_blank">⬇ Descargar WEBBANK</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="badge">
+    <span class="badge-dot"></span>
+    v1.0 — Windows · Gratis
+  </div>
+
+  <h1>
+    BANCA<br>
+    <span class="accent">DIGITAL</span><br>
+    <span class="dim">+ CRIPTO</span>
+  </h1>
+
+  <p class="hero-sub">
+    Sistema bancario completo construido en C++. Gestiona tu dinero, realiza transferencias y compra criptomonedas con precios en tiempo real desde CoinGecko API.
+  </p>
+
+  <div class="hero-ctas">
+    <a class="btn-primary" href="sourse/files/WEBBANK-Installer-v1.0.exe" target="_blank">
+      ⬇ Descargar ahora — v1.0
+    </a>
+    <!--
+    <a class="btn-ghost" href="https://github.com/Dark-D15/WEBANK" target="_blank">
+      ⭐ Ver en GitHub
+    </a>
+  -->
+  </div>
+
+  <div class="terminal">
+    <div class="terminal-bar">
+      <div class="dot dot-r"></div>
+      <div class="dot dot-y"></div>
+      <div class="dot dot-g"></div>
+      <span class="terminal-title">webbank — sistema bancario v1.0</span>
+    </div>
+    <div class="terminal-body">
+      <div><span class="t-prompt">$</span> <span class="t-cmd">./banco.exe</span></div>
+      <div class="t-dim">──────────────────────────────────────────────</div>
+      <div><span class="t-gold">   BIENVENIDO A WEBBANK</span></div>
+      <div class="t-dim">──────────────────────────────────────────────</div>
+      <div class="t-dim">  1) Iniciar sesión</div>
+      <div class="t-dim">  2) Crear cuenta</div>
+      <div class="t-dim">  3) Términos y servicios</div>
+      <div class="t-dim">──────────────────────────────────────────────</div>
+      <div><span class="t-prompt">→</span> <span class="t-out">Verificando credenciales...</span></div>
+      <div><span class="t-out">✓ Inicio de sesión exitoso!</span></div>
+      <div><span class="t-out">✓ BTC: $95,432.10 · ETH: $3,521.80 · ADA: $0.87</span></div>
+      <div><span class="t-prompt">$</span> <span class="cursor"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker">
+    <div class="ticker-item">🟡 <span class="ticker-name">Bitcoin (BTC)</span> <span class="ticker-val">$95,000</span> <span class="ticker-up">▲ 2.3%</span></div>
+    <div class="ticker-item">🔵 <span class="ticker-name">Ethereum (ETH)</span> <span class="ticker-val">$3,500</span> <span class="ticker-up">▲ 1.8%</span></div>
+    <div class="ticker-item">🟢 <span class="ticker-name">Cardano (ADA)</span> <span class="ticker-val">$0.85</span> <span class="ticker-down">▼ 0.5%</span></div>
+    <div class="ticker-item">💱 <span class="ticker-name">USD/PEN</span> <span class="ticker-val">S/ 3.75</span></div>
+    <div class="ticker-item">🏦 <span class="ticker-name">WEBBANK</span> <span class="ticker-val">v1.0</span> <span class="ticker-up">▲ Online</span></div>
+    <!-- repeat for seamless loop -->
+    <div class="ticker-item">🟡 <span class="ticker-name">Bitcoin (BTC)</span> <span class="ticker-val">$95,000</span> <span class="ticker-up">▲ 2.3%</span></div>
+    <div class="ticker-item">🔵 <span class="ticker-name">Ethereum (ETH)</span> <span class="ticker-val">$3,500</span> <span class="ticker-up">▲ 1.8%</span></div>
+    <div class="ticker-item">🟢 <span class="ticker-name">Cardano (ADA)</span> <span class="ticker-val">$0.85</span> <span class="ticker-down">▼ 0.5%</span></div>
+    <div class="ticker-item">💱 <span class="ticker-name">USD/PEN</span> <span class="ticker-val">S/ 3.75</span></div>
+    <div class="ticker-item">🏦 <span class="ticker-name">WEBBANK</span> <span class="ticker-val">v1.0</span> <span class="ticker-up">▲ Online</span></div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat reveal">
+    <span class="stat-val">3</span>
+    <span class="stat-label">CRIPTOS DISPONIBLES</span>
+  </div>
+  <div class="stat reveal">
+    <span class="stat-val">Firebase</span>
+    <span class="stat-label">BASE DE DATOS EN NUBE</span>
+  </div>
+  <div class="stat reveal">
+    <span class="stat-val">100%</span>
+    <span class="stat-label">PRECIOS EN TIEMPO REAL</span>
+  </div>
+  <div class="stat reveal">
+    <span class="stat-val">C++17</span>
+    <span class="stat-label">TECNOLOGÍA BASE</span>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="section-inner">
+    <div class="reveal">
+      <div class="section-tag">Características</div>
+      <h2>Todo lo que necesitas<br>en un solo programa</h2>
+      <p class="section-desc">WEBBANK integra banca personal con inversiones cripto reales. Desde transferencias seguras hasta portafolios en tiempo real.</p>
+    </div>
+
+    <div class="features-grid reveal">
+      <div class="feat">
+        <span class="feat-icon">🔐</span>
+        <div class="feat-title">Autenticación Segura</div>
+        <div class="feat-desc">Sistema de login con validación robusta. Contraseñas encriptadas con requisitos de seguridad: mayúsculas, números y caracteres especiales obligatorios.</div>
+      </div>
+      <div class="feat">
+        <span class="feat-icon">💸</span>
+        <div class="feat-title">Transferencias Instantáneas</div>
+        <div class="feat-desc">Envía dinero a otros usuarios de WEBBANK en segundos. Límite de S/ 10,000 por operación con confirmación de seguridad y registro automático.</div>
+      </div>
+      <div class="feat">
+        <span class="feat-icon">📈</span>
+        <div class="feat-title">Inversiones en Cripto</div>
+        <div class="feat-desc">Compra Bitcoin, Ethereum y Cardano con precios reales obtenidos de CoinGecko API. Vende parcialmente (25%, 50%, 75%) o en su totalidad.</div>
+      </div>
+      <div class="feat">
+        <span class="feat-icon">📊</span>
+        <div class="feat-title">Portafolio en Tiempo Real</div>
+        <div class="feat-desc">Visualiza tus ganancias y pérdidas actualizadas al instante. Compara precio de compra vs precio actual y calcula tu rendimiento exacto.</div>
+      </div>
+      <div class="feat">
+        <span class="feat-icon">📝</span>
+        <div class="feat-title">Historial Completo</div>
+        <div class="feat-desc">Cada transacción queda registrada con fecha, hora, tipo y monto. Depósitos, transferencias, compras y ventas de cripto, todo guardado en la nube.</div>
+      </div>
+      <div class="feat">
+        <span class="feat-icon">☁️</span>
+        <div class="feat-title">Base de Datos en la Nube</div>
+        <div class="feat-desc">Datos seguros en Firebase Realtime Database. Tu saldo disponible, ahorros e inversiones sincronizados siempre, sin riesgo de pérdida local.</div>
+      </div>
+      <div class="feat">
+        <span class="feat-icon">💰</span>
+        <div class="feat-title">Resumen Financiero</div>
+        <div class="feat-desc">Vista unificada de saldo disponible, ahorros e inversiones. Calcula tu patrimonio total en soles peruanos (PEN) de forma instantánea.</div>
+      </div>
+      <div class="feat">
+        <span class="feat-icon">🛠️</span>
+        <div class="feat-title">Soporte Constante</div>
+        <div class="feat-desc">Envio de aportaciones abierta, modificacioines entre otros.</div>
+      </div>
+      <div class="feat">
+        <span class="feat-icon">🔒</span>
+        <div class="feat-title">Gestión de Cuenta</div>
+        <div class="feat-desc">Cambia tu contraseña en cualquier momento con verificación de seguridad. Activa o desactiva tu cuenta con confirmación múltiple.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" style="background: rgba(13,17,23,0.5);">
+  <div class="section-inner">
+    <div class="reveal">
+      <div class="section-tag">Cómo funciona</div>
+      <h2>De cero a invertir<br>en 4 pasos</h2>
+    </div>
+
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-num">01</div>
+        <div class="step-title">Descarga e instala</div>
+        <div class="step-desc">Descarga el instalador para Windows, ejecuta y siguiente. Sin configuraciones complicadas.</div>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">02</div>
+        <div class="step-title">Crea tu cuenta</div>
+        <div class="step-desc">Regístrate con tu email y una contraseña segura. Tus datos se guardan encriptados en Firebase automáticamente.</div>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">03</div>
+        <div class="step-title">Gestiona tu dinero</div>
+        <div class="step-desc">Consulta saldos, realiza transferencias a otros usuarios WEBBANK y simula préstamos con tasas reales.</div>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">04</div>
+        <div class="step-title">Invierte en cripto</div>
+        <div class="step-desc">Compra BTC, ETH o ADA con precios en tiempo real. Monitorea tu portafolio y vende cuando lo desees.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TECH -->
+<section id="tech">
+  <div class="section-inner">
+    <div class="reveal">
+      <div class="section-tag">Tecnología</div>
+      <h2>Construido con<br>herramientas reales</h2>
+      <p class="section-desc">WEBBANK usa tecnologías de producción para garantizar datos seguros y precios actualizados al segundo.</p>
+    </div>
+
+    <div class="tech-list reveal">
+      <div class="tech-pill"><span class="tech-pill-dot" style="background:#00aaff"></span>C++17</div>
+      <div class="tech-pill"><span class="tech-pill-dot" style="background:#ff7518"></span>Firebase Realtime DB</div>
+      <div class="tech-pill"><span class="tech-pill-dot" style="background:#00d4ff"></span>CoinGecko API</div>
+      <div class="tech-pill"><span class="tech-pill-dot" style="background:#6bceef"></span>libcurl</div>
+      <div class="tech-pill"><span class="tech-pill-dot" style="background:#f59e0b"></span>nlohmann JSON</div>
+      <div class="tech-pill"><span class="tech-pill-dot" style="background:#10b981"></span>ExchangeRate API</div>
+      <div class="tech-pill"><span class="tech-pill-dot" style="background:#6366f1"></span>Windows Console</div>
+    </div>
+  </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section id="download">
+  <div class="section-inner">
+    <div class="dl-box reveal">
+      <div class="dl-info">
+        <h3>WEBBANK v1.0</h3>
+        <p>Sistema bancario completo con inversiones en criptomonedas.<br>Solo para Windows. Requiere conexión a internet.</p>
+        <div class="dl-meta">
+          <div class="dl-tag"> Windows 10/11 (64-bit)</div>
+          <div class="dl-tag"> Requiere internet</div>
+          <div class="dl-tag"> ~100 MB</div>
+          <div class="dl-tag"> Gratis</div>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px;align-items:center;">
+        <a class="btn-primary" href="sourse/files/WEBBANK-Installer-v1.0.exe" target="_blank">
+          ⬇ Descargar para Windows
+        </a>
+        <!--
+        <a class="btn-ghost" href="https://github.com/Dark-D15/WEBANK" target="_blank" style="font-size:0.82rem;padding:10px 24px;">
+          Ver código fuente en GitHub
+        </a>
+        -->
+      </div>
+      
+    </div>
+
+    <div class="req-grid reveal" style="margin-top:40px;">
+      <div class="req-item">
+        <span class="req-icon">🖥️</span>
+        <div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:4px;">Sistema Operativo</div>
+          <div style="color:var(--muted);font-size:0.75rem;">Windows 10 o superior (64 bits)</div>
+        </div>
+      </div>
+      <div class="req-item">
+        <span class="req-icon">🌐</span>
+        <div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:4px;">Conexión</div>
+          <div style="color:var(--muted);font-size:0.75rem;">Internet activo para Firebase y precios cripto</div>
+        </div>
+      </div>
+      <div class="req-item">
+        <span class="req-icon">💾</span>
+        <div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:4px;">Espacio en disco</div>
+          <div style="color:var(--muted);font-size:0.75rem;">Mínimo 100 MB disponibles</div>
+        </div>
+      </div>
+      <div class="req-item">
+        <span class="req-icon">🖱️</span>
+        <div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:4px;">Pantalla</div>
+          <div style="color:var(--muted);font-size:0.75rem;">Mínimo 1024×768 recomendado</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">WEB<span>BANK</span> <span style="color:var(--muted);font-size:0.7rem;font-family:'DM Mono',monospace;font-weight:300;"> v1.0 · 2026</span></div>
+  <div class="footer-copy">© 2026 Dark-D15. Todos los derechos reservados.</div>
+  <div class="footer-links">
+    <!--
+    <a href="https://github.com/Dark-D15/WEBANK" target="_blank">GitHub</a>
+    <a href="https://github.com/Dark-D15/WEBANK/issues" target="_blank">Soporte</a>
+    <a href="https://github.com/Dark-D15/WEBANK/releases" target="_blank">Releases</a>
+    -->
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
